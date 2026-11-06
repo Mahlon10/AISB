@@ -368,47 +368,6 @@ export default function TeamPage() {
         </div>
       </section>
 
-
-      {/* =========================================================
-          JOIN US
-      ========================================================== */}
-      <section className="py-20 px-4 bg-gradient-to-r from-primary/10 to-accent/10">
-
-        <div className="max-w-4xl mx-auto text-center">
-
-          <Reveal>
-            <h2 className="text-3xl font-bold mb-6">
-              Join the AISB Community
-            </h2>
-          </Reveal>
-
-          <Reveal>
-            <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto leading-8">
-              Be part of a growing community exploring how AI can empower small businesses across Ghana and Africa. Connect with entrepreneurs, researchers, developers, and innovators to share ideas, solve real-world business challenges, and make AI more accessible to everyone.
-            </p>
-          </Reveal>
-
-          <Reveal>
-            <button
-              className="
-                px-8
-                py-3
-                bg-primary
-                text-primary-foreground
-                font-semibold
-                rounded-lg
-                hover:opacity-90
-                transition-opacity
-              "
-            >
-              View Open Positions
-            </button>
-          </Reveal>
-
-        </div>
-
-      </section>
-
     </main>
   );
 }
