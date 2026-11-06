@@ -196,7 +196,7 @@ export default function ProjectsPage() {
                     </p>
                     <a href="https://www.instagram.com/aisb.ig?utm_source=qr&rpxt=NjFsNWo5bThiNmF4" 
                       target="_blank" rel="noopener noreferrer">
-                      <Button className="mt-2 border-0 bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white shadow-[0_8px_25px_rgba(221,42,123,0.35)] hover:brightness-110">
+                      <Button className="mt-2 border-0 bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white shadow-[0_8px_25px_rgba(221,42,123,0.35)] hover:brightness-110 cursor-pointer">
                         Explore BrandScenes
                         <ArrowRight className="size-4" />
                       </Button>
