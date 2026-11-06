@@ -5,6 +5,7 @@ import { useEffect, useRef } from 'react'
 import { ArrowRight, Play, Sparkles } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Reveal } from '@/components/reveal'
+import Link from "next/link"
 
 const reelVideos = [
   { src: '/adi.mp4', label: 'Reel 2' },
@@ -129,10 +130,12 @@ export default function ProjectsPage() {
                     Makes business intelligence more accessible for teams without a data analyst on hand.
                   </li>
                 </ul>
-                <Button className="mt-2">
-                  Explore product
-                  <ArrowRight className="size-4" />
-                </Button>
+                <Button asChild className="mt-2">
+  <a href="https://smartbi-five.vercel.app/" target="_blank" rel="noopener noreferrer">
+    Explore Project
+    <ArrowRight className="size-4" />
+  </a>
+</Button>
               </div>
             </div>
           </Reveal>
@@ -191,12 +194,13 @@ export default function ProjectsPage() {
                       It provides small businesses a faster way to produce quick, high-conversion content that feels
                       native to the platforms people use every day.
                     </p>
-                    <Button
-                      className="mt-2 border-0 bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white shadow-[0_8px_25px_rgba(221,42,123,0.35)] hover:brightness-110"
-                    >
-                      Explore BrandScenes
-                      <ArrowRight className="size-4" />
-                    </Button>
+                    <a href="https://www.instagram.com/aisb.ig?utm_source=qr&rpxt=NjFsNWo5bThiNmF4" 
+                      target="_blank" rel="noopener noreferrer">
+                      <Button className="mt-2 border-0 bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white shadow-[0_8px_25px_rgba(221,42,123,0.35)] hover:brightness-110">
+                        Explore BrandScenes
+                        <ArrowRight className="size-4" />
+                      </Button>
+                    </a>
                   </div>
                 </div>
               </div>
