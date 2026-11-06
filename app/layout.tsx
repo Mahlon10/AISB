@@ -39,12 +39,8 @@ export const metadata: Metadata = {
     'A research group advancing applied and agentic AI for small businesses across Ghana. Explore our vision, team, products, and whitepaper.',
   generator: 'v0.app',
   icons: {
-    icon: [
-      { url: '/fav1.png', media: '(prefers-color-scheme: light)' },
-      { url: '/fav1.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
-    ],
-    apple: '/fav1.png',
+    icon: '/fav1.png?v=2',
+    apple: '/fav1.png?v=2',
   },
 }
 

@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 type Line = { kind: 'prompt' | 'think' | 'tool' | 'out'; text: string }
 
 const SCRIPT: Line[] = [
-  { kind: 'prompt', text: 'analyze last month for "Euma Collections"' },
+  { kind: 'prompt', text: 'analyze last month sales for "Euma Collections"' },
   { kind: 'think', text: 'reading 1,204 mobile-money transactions…' },
   { kind: 'out', text: 'Sales up 18% MoM. Shoes category driving 62% of revenue.' },
   { kind: 'think', text: 'detecting low-stock risk before festive season…' },
@@ -73,7 +73,7 @@ export function AgentTerminal() {
         <span className="size-3 rounded-full bg-accent/70" />
         <span className="size-3 rounded-full bg-primary/70" />
         <span className="ml-3 font-mono text-xs text-muted-foreground">
-          asb-agent — live demo
+          aisb-agent — live demo
         </span>
         <span className="ml-auto flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-widest text-primary">
           <span className="relative flex size-2">
