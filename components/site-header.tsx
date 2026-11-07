@@ -32,7 +32,7 @@ export default function SiteHeader() {
 
         {/* Desktop Navigation */}
         <nav
-          className="items-center gap-1 md:flex"
+          className="hidden items-center gap-1 md:flex"
           aria-label="Primary"
         >
           {nav.map((item) => {
